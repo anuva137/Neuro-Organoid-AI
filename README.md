@@ -141,7 +141,7 @@ The project involved building an AI-assisted platform for brain organoid drug sc
 - Participated in project development and planning.
 - Worked on understanding the project workflow.
 - Contributed to testing, documentation and demo preparation.
-- 
+
 ---
 
 ## License
