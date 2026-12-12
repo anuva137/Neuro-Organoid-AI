@@ -131,7 +131,17 @@ organoid-screen-ai/
 ├── pyproject.toml
 └── README.md
 ```
+## Team & Contributions
 
+NeuroOrganoid AI was developed as a collaborative group project.
+
+The project involved building an AI-assisted platform for brain organoid drug screening using computer vision and electrophysiological analysis.
+
+**My Contribution:**
+- Participated in project development and planning.
+- Worked on understanding the project workflow.
+- Contributed to testing, documentation and demo preparation.
+- 
 ---
 
 ## License
